@@ -160,7 +160,7 @@ async onText(@Ctx() ctx: Context) {
   const text = ctx.message.text;
 
   const address = await this.addressModel.findOne({
-    user_id: user._id, // ⚠️ FIX: user._id emas
+    user_id: user._id, 
     last_state: { $ne: "success" }
   });
 
